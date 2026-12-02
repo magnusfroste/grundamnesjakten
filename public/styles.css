@@ -126,7 +126,6 @@ body {
   gap: clamp(10px, 2vw, 24px);
   min-height: clamp(96px, 17vh, 150px);
 }
-#kotten { width: clamp(74px, 11vh, 118px); height: clamp(74px, 11vh, 118px); flex: 0 0 auto; }
 #aterkoppling {
   flex: 1 1 auto;
   font-size: clamp(16px, 2.1vw, 23px);
@@ -161,7 +160,6 @@ body {
   overflow: auto;
 }
 .start-inner { max-width: 640px; width: 100%; text-align: center; }
-#kottenStart { width: clamp(88px, 16vh, 130px); height: clamp(88px, 16vh, 130px); }
 h1 { font-size: clamp(30px, 5vw, 46px); margin: 6px 0 10px; }
 .ingress { font-size: clamp(17px, 2.3vw, 21px); line-height: 1.45; margin: 0 0 14px; }
 .sa-funkar {
@@ -221,3 +219,5 @@ h1 { font-size: clamp(30px, 5vw, 46px); margin: 6px 0 10px; }
   .kort { min-height: 66px; }
   .sa-funkar li { padding: 7px 12px; }
 }
+/* the revision, small at the bottom of the start screen */
+.version{font-size:.8rem;opacity:.65;margin:.8rem 0 0;text-align:center}
