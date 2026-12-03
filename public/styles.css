@@ -28,6 +28,7 @@ html, body {
 body {
   display: grid;
   grid-template-rows: auto 4px 1fr;
+  grid-template-columns: minmax(0, 1fr); /* a wide row never pushes the page past the screen */
   height: 100dvh;
   overflow: hidden;
 }
@@ -217,6 +218,10 @@ h1 { font-size: clamp(30px, 5vw, 46px); margin: 6px 0 10px; }
 }
 @media (max-width: 420px) {
   .kort { min-height: 66px; }
+  #hud { gap: 8px; }
+  #hudVanster { white-space: nowrap; }
+  #prickar { gap: 4px; min-width: 0; }
+  .prick { width: 8px; height: 8px; flex: 0 0 auto; }
   .sa-funkar li { padding: 7px 12px; }
 }
 /* the revision, small at the bottom of the start screen */
